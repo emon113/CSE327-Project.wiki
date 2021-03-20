@@ -18,10 +18,12 @@ Link: [Document](https://jsdoc.app/)
 
 Source Code With comment-
 
-![](C:\Users\ASUS\Pictures\Screenshots\1.png)
+![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/1.png)
 
 Resulting HTML page-
 
-![](https://drive.google.com/file/d/1tOq1pW7oSzS9NYzRRrCeADYe5EE2ThKz/view?usp=sharing)
+![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/2.jpg)
 
-![](https://drive.google.com/file/d/1mRyl2cCLtFbUjJ7nISjHqHrgPFjkFE3e/view?usp=sharing)
+![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/3.png)
+
+
