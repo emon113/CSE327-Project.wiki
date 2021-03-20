@@ -1,3 +1,3 @@
 # Documentation Tool
 
-#*Getting Started:*
+# *Getting Started:*
