@@ -4,9 +4,9 @@
 
 ***Information Updates/Reminders***
 
-*The next 1-2weeks, we will work on use case diagrams and UI for the project.
+* The next 1-2weeks, we will work on use case diagrams and UI for the project.
 
-*Everyone should overcome any knowledge gap at this time.
+* Everyone should overcome any knowledge gap at this time.
 
 ***Decisions Needed***
 
@@ -16,6 +16,6 @@
 
 ***General Items***
 
-*Allocate 2/3 team members to create the use case diagram.
+* Allocate 2/3 team members to create the use case diagram.
 
-*Allocate all three team members to some tasks related to UI design.
+* Allocate all three team members to some tasks related to UI design.
