@@ -4,13 +4,13 @@
 
 ### All variables, functions and methods must use lowercase camelCase.
 
-**Examples:**
+**Example:**
 
-`var salaryOfEmployee`
+`var salaryOfEmployee;`
 
-`var addressOfManager`
+`var addressOfManager;`
 
-`var nameOfCustomer`
+`var nameOfCustomer;`
 
 `var function totalAmount()`
 
@@ -23,7 +23,7 @@
 ## Constants
 ### Constants must be uppercase with spaces delimited by underscores.
 
-**Examples:**
+**Example:**
 
 `MAX_ITEM `
 
@@ -31,6 +31,8 @@
 
 ## Classes, constructors
 ### Constructor functions and class names must use uppercase CamelCase.
+
+**Example:**
 
 `class ThisClass`
 
@@ -41,21 +43,27 @@
 `}`
 ## Booleans
 ### Boolean type variables should ideally start with “is/has/have”.
-**Examples:**
+**Example:**
 
-`isMedicineAvailable = True`
+`isMedicineAvailable = True;`
+
+## Event handles, callback functions
+### Event handlers and callback functions should be prefixed with “on”:
+**Example:**
+
+`jQuery('.download').click(onDownloadClick);`
 
 # Quotations
-### Single quotations should be used in Javascript.
-**Examples:**
+### We will stick to single quotations for Javascript and double quotations for HTML.
+**Example:**
 
 `jQuery('<div id="my-div" />').appendTo('body');`
 
 # Braces
 ### Starting braces should be placed on a new line.
-**Examples:**
+**Example:**
 
-`function sum()`
+`function sum(a, b)`
 
 `{`
 
@@ -65,3 +73,30 @@
 
 # Indentation
 ### Since all members are using the same environment, "Tab" should be used.
+**Example:**
+
+`if (full)`
+
+`{`
+
+	`url = 'facebook' + url;`
+
+`}`
+
+# Ending statements
+### We will strictly use a semi-colon to denote the end of a line/command.
+**Example:**
+
+`var myName;`
+
+# Spacing
+### Use single white spaces around operators.
+**Example:**
+
+`//Good a = b + c;`
+
+`//Bad  a=b+c;`
+
+***
+
+### Note: We have taken inspiration from [ckan.org](https://docs.ckan.org/en/2.9/contributing/javascript.html).
