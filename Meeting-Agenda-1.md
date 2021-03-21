@@ -1,5 +1,3 @@
-# Meeting Agenda 1
-
 Date/Location: 19-March-2021 at 09:30 pm in Discord
 
 ## Information Updates/Reminders
