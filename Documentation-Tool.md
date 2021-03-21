@@ -1,5 +1,3 @@
-# Documentation Tool
-
 ## Getting Started: 
 
 JSDoc is an API documentation generator for JavaScript. You add documentation comments directly to your source code, right alongside the code itself. The JSDoc tool will scan your source code and generate an HTML documentation website for you. To set up JSDoc and get an idea about how it works click on the link given below and watch the video.
