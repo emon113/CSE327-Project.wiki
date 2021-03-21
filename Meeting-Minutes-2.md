@@ -1,5 +1,3 @@
-# **Meeting Minutes 2**
-
 **Date/Location:** 20-03-2021, Discord
 
 **Attendees:** Abdullah Al Ahad (AA), Md Mahbubur Rahman (MR), Shihabur Rahman Samrat (SR)
