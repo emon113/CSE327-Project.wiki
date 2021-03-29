@@ -118,8 +118,10 @@
 **View Company**
 1. Pharmacist has to navigate to the company page.
 
+
 **View Representatives**
 1.Pharmacist has to navigate to the representatives page.
+
 
 **View Shortage**
 1.Pharmacist has to navigate to the shortage page.
