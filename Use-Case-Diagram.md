@@ -1,1 +1,1 @@
-![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/UseCase-3.png)
+![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/UseCase-6.png)
