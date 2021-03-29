@@ -126,6 +126,7 @@
 
 
 **View Shortage**
+
 1.Pharmacist has to navigate to the shortage page.
 
 ### Precondition:
