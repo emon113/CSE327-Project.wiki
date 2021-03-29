@@ -122,12 +122,12 @@
 
 **View Representatives**
 
-1.Pharmacist has to navigate to the representatives page.
+1. Pharmacist has to navigate to the representatives page.
 
 
 **View Shortage**
 
-1.Pharmacist has to navigate to the shortage page.
+1. Pharmacist has to navigate to the shortage page.
 
 ### Precondition:
 1. Pharmacist must be logged in.
