@@ -108,14 +108,19 @@
 ## Title: View
 ### Actor: Pharmacist
 ### Scenario:
+
 **View Medicine**
 1. Pharmacist has to navigate to the medicines page.
+
 **View Employee**
 1. Pharmacist has to navigate to the medicines page.
+
 **View Company**
 1. Pharmacist has to navigate to the company page.
+
 **View Representatives**
 1.Pharmacist has to navigate to the representatives page.
+
 **View Shortage**
 1.Pharmacist has to navigate to the shortage page.
 ### Precondition:
