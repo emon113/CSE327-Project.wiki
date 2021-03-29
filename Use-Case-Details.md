@@ -123,6 +123,7 @@
 
 **View Shortage**
 1.Pharmacist has to navigate to the shortage page.
+
 ### Precondition:
 1. Pharmacist must be logged in.
 2. Pharmacist must be on the page he/she wants to view .
@@ -136,30 +137,35 @@
 ## Title: Update
 ### Actor: Manager
 ### Scenario:
+
 **Update Medicine**
 1. Manager has to navigate to the Update page.
 2. Manager can press the update button from the corresponding medicine.
 3. Manager will be redirected to the update medicine page.
 4. Manager can update each medicine’s stock, purchase price, retail price, shelf no, expiry date.
 5. Manager can press the update button after filling up the updated information.
+
 **Update Company**
 1. Manager has to navigate to the Company page.
 2. Manager can press the update button from the corresponding company.
 3. Manager will be redirected to the update company page.
 4. Manager can update a company’s address, email and phone number.
 5. Manager can press the update button after filling up the updated information.
+
 **Update Representatives**
 1. Manager has to navigate to the Representative page.
 2. Manager can press the update button from the corresponding representatives.
 3. Manager will be redirected to the update representatives page.
 4. Manager can update a representative’s email and phone number.
 5. Manager can press the update button after filling up the updated information.
+
 **Update Pharmacist’s Information**
 1. Manager has to navigate to the Employees page.
 2. Manager can press the update button from the corresponding pharmacist.
 3. Manager will be redirected to the update pharmacist’s information page.
 4. Manager can update a pharmacist's address, email, phone number and salary.
 5. Manager can press the update button after filling up the updated information.
+
 ### Precondition:
 1. Manager must be logged in.
 2. Manager must be on a page where he/she wants to update.
