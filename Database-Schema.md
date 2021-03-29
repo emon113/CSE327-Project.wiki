@@ -1,0 +1,1 @@
+![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/Database_Schema.png)
