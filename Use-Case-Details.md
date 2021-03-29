@@ -1,4 +1,4 @@
-1. > 1. * ## Title: Login
+## Title: Login
 ### Actor: Pharmacist
 ### Scenario:
 1. Input username and password.
