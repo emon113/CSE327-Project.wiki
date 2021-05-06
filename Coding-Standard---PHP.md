@@ -29,9 +29,9 @@
 
 **Example:**
 
-`MAX_ITEM `
+`$MAX_ITEM `
 
-`TOTAL `
+`$TOTAL `
 
 ## Classes, constructors
 ### Constructor functions and class names must use PascalCase.
@@ -69,12 +69,6 @@
 	`url = 'facebook' + url;`
 
 `}`
-
-# Ending statements
-### We will strictly use a semi-colon to denote the end of a line/command.
-**Example:**
-
-`$myName;`
 
 # Spacing
 ### Use single white spaces around operators.
