@@ -2,23 +2,25 @@
 
 ## Variables, functions and methods
 
-### All variables, functions and methods must use lowercase camelCase.
+### All variables, functions and methods must use camelCase.
 
 **Example:**
 
-`var salaryOfEmployee;`
+`$salaryOfEmployee;`
 
-`var addressOfManager;`
+`$addressOfManager;`
 
-`var nameOfCustomer;`
+`$nameOfCustomer;`
 
-`var function totalAmount()`
+`public static function totalAmount() {`
 
-`{.....}`
+`.....`
+`}`
 
-`var function totalProfit()`
+`public static function totalProfit() {`
 
-`{.....}`
+`.....`
+`}`
 
 ## Constants
 ### Constants must be uppercase with spaces delimited by underscores.
@@ -30,7 +32,7 @@
 `TOTAL `
 
 ## Classes, constructors
-### Constructor functions and class names must use uppercase CamelCase.
+### Constructor functions and class names must use PascalCase.
 
 **Example:**
 
@@ -53,19 +55,11 @@
 
 `jQuery('.download').click(onDownloadClick);`
 
-# Quotations
-### We will stick to single quotations for Javascript and double quotations for HTML.
-**Example:**
-
-`jQuery('<div id="my-div" />').appendTo('body');`
-
 # Braces
-### Starting braces should be placed on a new line.
+### Starting braces should be placed on the same line as the statement, NOT a on new line.
 **Example:**
 
-`function sum(a, b)`
-
-`{`
+`function sum(a, b) {`
 
 `.....`
 
@@ -87,7 +81,7 @@
 ### We will strictly use a semi-colon to denote the end of a line/command.
 **Example:**
 
-`var myName;`
+`$myName;`
 
 # Spacing
 ### Use single white spaces around operators.
@@ -96,7 +90,3 @@
 `//Good a = b + c;`
 
 `//Bad  a=b+c;`
-
-***
-
-### Note: We have taken inspiration from [ckan.org](https://docs.ckan.org/en/2.9/contributing/javascript.html).
