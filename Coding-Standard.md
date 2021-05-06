@@ -15,11 +15,13 @@
 `public static function totalAmount() {`
 
 `.....`
+
 `}`
 
 `public static function totalProfit() {`
 
 `.....`
+
 `}`
 
 ## Constants
@@ -36,9 +38,7 @@
 
 **Example:**
 
-`class ThisClass`
-
-`{`
+`class ThisClass {`
 
 `.....`
 
