@@ -47,19 +47,13 @@
 ### Boolean type variables should ideally start with “is/has/have”.
 **Example:**
 
-`isMedicineAvailable = True;`
-
-## Event handles, callback functions
-### Event handlers and callback functions should be prefixed with “on”:
-**Example:**
-
-`jQuery('.download').click(onDownloadClick);`
+`$isMedicineAvailable = True;`
 
 # Braces
 ### Starting braces should be placed on the same line as the statement, NOT a on new line.
 **Example:**
 
-`function sum(a, b) {`
+`public static function sum(a, b) {`
 
 `.....`
 
@@ -69,9 +63,8 @@
 ### Since all members are using the same environment, "Tab" should be used.
 **Example:**
 
-`if (full)`
+`if (full) {`
 
-`{`
 
 	`url = 'facebook' + url;`
 
