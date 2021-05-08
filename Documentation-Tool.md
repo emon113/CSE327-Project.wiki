@@ -1,5 +1,5 @@
 ## Getting Started: 
-Doxygen is the de facto standard tool for generating documentation from annotated C++ sources, but it also supports other popular programming languages such as C, Objective-C, C#, PHP, Java, Python, IDL (Corba, Microsoft, and UNO/OpenOffice flavors), Fortran, VHDL and to some extent D.
+Doxygen is the standard tool for generating documentation from annotated C++ sources, but it also supports other popular programming languages such as C, Objective-C, C#, PHP, Java, Python, IDL (Corba, Microsoft, and UNO/OpenOffice flavors), Fortran, VHDL and to some extent D.
 You add documentation comments directly to your source code, right alongside the code itself. The Doxygen tool will scan your source code and generate an HTML documentation website for you. This tool has an gui for easy navigation. 
 ## You can install the latest version from the link below.
 
