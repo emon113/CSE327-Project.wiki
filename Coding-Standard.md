@@ -1,8 +1,8 @@
 # Naming Conventions
 
-## Variables, functions and methods
+## Variables, functions
 
-### All variables, functions and methods must use camelCase.
+### All variables, functions (except test functions) must use camelCase.
 
 **Example:**
 
@@ -77,3 +77,20 @@
 `//Good a = b + c;`
 
 `//Bad  a=b+c;`
+
+## Test functions
+### All test functions must use the following format.
+
+`test_MethodName_StateUnderTest_ExpectedBehavior() {`
+
+`.....`
+
+`}`
+
+**Example:**
+
+`test_isAdult_AgeLessThan18_False() {`
+
+`.....`
+
+`}`
