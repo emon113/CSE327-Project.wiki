@@ -21,8 +21,10 @@ Source Code With comment-
 
 Resulting HTML page-
 
-![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/2.jpg)
+![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/2.png)
 
 ![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/3.png)
+
+![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/4.png)
 
 
