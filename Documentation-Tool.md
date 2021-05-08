@@ -1,15 +1,16 @@
 ## Getting Started: 
+Doxygen is the de facto standard tool for generating documentation from annotated C++ sources, but it also supports other popular programming languages such as C, Objective-C, C#, PHP, Java, Python, IDL (Corba, Microsoft, and UNO/OpenOffice flavors), Fortran, VHDL and to some extent D.
+You add documentation comments directly to your source code, right alongside the code itself. The Doxygen tool will scan your source code and generate an HTML documentation website for you. This tool has an gui for easy navigation. 
+## You can install the latest version from the link below.
 
-JSDoc is an API documentation generator for JavaScript. You add documentation comments directly to your source code, right alongside the code itself. The JSDoc tool will scan your source code and generate an HTML documentation website for you. To set up JSDoc and get an idea about how it works click on the link given below and watch the video.
-
-Link: [Crash Course](https://www.youtube.com/watch?v=YK-GurROGIg&t=553s)
+### [Install Doxygen](https://www.doxygen.nl/download.html)
 
 
 ## Written Information: 
 
-All the useful information about JSDoc (i.e Block Tags, Inline Tags, JSDoc Examples) can be found on the website given below.
+All the useful information about Doxygen (i.e Block Tags, Inline Tags, Examples) can be found on the website given below.
 
-Link: [Document](https://jsdoc.app/)
+### [Document](https://vhernando.github.io/doxygen-syntax-howto-document)
 
 
 ## Example:
