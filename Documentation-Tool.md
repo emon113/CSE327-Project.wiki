@@ -5,12 +5,17 @@ You add documentation comments directly to your source code, right alongside the
 
 ### [Install Doxygen](https://www.doxygen.nl/download.html)
 
+## GUI usage
+
+### [Doxywizard](https://www.doxygen.nl/manual/doxywizard_usage.html)
 
 ## Written Information: 
 
 All the useful information about Doxygen (i.e Block Tags, Inline Tags, Examples) can be found on the website given below.
 
+
 ### [Document](https://vhernando.github.io/doxygen-syntax-howto-document)
+
 
 
 ## Example:
