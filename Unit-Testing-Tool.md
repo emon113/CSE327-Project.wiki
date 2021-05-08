@@ -7,7 +7,7 @@ We distribute a [PHP Archive (PHAR)](https://www.php.net/phar) that contains eve
 
 ![](https://github.com/emon113/CSE327-Project/blob/main/Images/testingtool1.PNG)
 
-###Composer
+### Composer
 You can add PHPUnit as a local, per-project, development-time dependency to your project using [Composer](https://getcomposer.org/):
 
 ![](https://github.com/emon113/CSE327-Project/blob/main/Images/testingtool2.PNG)
@@ -15,8 +15,8 @@ You can add PHPUnit as a local, per-project, development-time dependency to your
 composer.json should look similar to this (If we download PHPUnit by composer):
 ![](https://github.com/emon113/CSE327-Project/blob/main/Images/testingtool3.PNG)
 
-##Testing
+## Testing
 ![](https://github.com/emon113/CSE327-Project/blob/main/Images/testingtool4.PNG)
 
-##Test Execution
+## Test Execution
 ![](https://github.com/emon113/CSE327-Project/blob/main/Images/testingtool5.PNG)
