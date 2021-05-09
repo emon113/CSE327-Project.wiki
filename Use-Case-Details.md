@@ -46,7 +46,7 @@
 2. Search button functionality is faulty.
 
 ## Title: Delete
-### Actor: Manager
+### Actor: Pharmacist
 ### Scenario:
 **Delete Medicine**
 1. Manager has to navigate to the medicines page.
@@ -140,7 +140,7 @@
 1. No database connection.
 2. Required page not found
 ## Title: Update
-### Actor: Manager
+### Actor: Pharmacist
 ### Scenario:
 
 **Update Medicine**
@@ -184,7 +184,7 @@
 
 
 ## Title: View Employees
-### Actor: Manager
+### Actor: Pharmacist
 ### Scenario:
 1. Manager has to navigate to the employees page to view employees.
 2. Manager can view all employees classified into managers and pharmacists.
@@ -235,7 +235,7 @@
 2. Login page not found.
 
 ## Title: View all sales
-### Actor: Manager
+### Actor: Pharmacist
 ### Scenario:
 1. Manager has to navigate to the Sales page.
 2. Manager can see all the sales made till that time. 
@@ -251,32 +251,8 @@
 2. Required page not found.
 3. System crashes.
 
-## Title: Keep Notes
-### Actor: Pharmacist
-### Scenario: 
-
-**View Notes**
-1. Pharmacists have to log into the system so that the home page is loaded.
-2. If Pharmacists are on Another page they must navigate to the Home page
-3. There will be a Notes widget on the home page where the pharmacist can see all the listed notes.
-
-**Add Notes**
-1. Pharmacists have to log into the system so that the home page is loaded.
-2.  If Pharmacists are on Another page they must navigate to the Home page
-3. There will be a Notes widget in the home and a button to add notes in it.
-### Precondition:
-1. Pharmacists must be logged in to the system successfully.
-2. Pharmacists must be on the home page.
-### Postcondition:
-1. Successful: Pharmacists are able to view and add notes.
-2. Unsuccessful: Notes are not seen in the widget and you can not add new notes.
-### Exception:
-1. No database connection.
-2. Required page not found.
-3. System crashes.
-
 ## Title: Add
-### Actor: Manager
+### Actor: Pharmacist
 ### Scenario:
 
 **Add Employee**
