@@ -22,7 +22,7 @@ All the useful information about Doxygen (i.e Block Tags, Inline Tags, Examples)
 
 Source Code With comment-
 
-![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/1.png)
+![](https://github.com/emon113/Pharmacy-Management-System-/blob/main/Images/x.png)
 
 Resulting HTML page-
 
