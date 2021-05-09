@@ -100,8 +100,7 @@
 ### Postcondition:
 1. Successful: The page will reload and the medicine will be added to the cart.
 2. Unsuccessful: The page will reload and an error message will be shown (i.e. Medicine not available in required quantity).
-3. Exception: 
-1.Stay on the same page and display all medicines.
+3. Exception: 1. Stay on the same page and display all medicines.
 ### Exception:
 1. No database connection.
 2. Add to cart button is faulty.
